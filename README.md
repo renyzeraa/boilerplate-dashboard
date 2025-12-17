@@ -4,14 +4,14 @@ Este é um boilerplate pronto para iniciar uma dashboard com react em SPA
 
 **Contém:**
 
-- [ ] React
-- [ ] Typescript
-- [ ] Shadcn
-- [ ] Tailwind v4
-- [ ] Vite
-- [ ] React Router
-- [ ] Lucide React Icons
-- [ ] Eslint + Prettier
+- [x] React
+- [x] Typescript
+- [x] Shadcn
+- [x] Tailwind v4
+- [x] Vite
+- [x] React Router
+- [x] Lucide React Icons
+- [x] Eslint + Prettier
 
 ## Uso
 
@@ -33,6 +33,10 @@ Este é um boilerplate pronto para iniciar uma dashboard com react em SPA
 
 ```bash
 npm install
+```
+
+```bash
+npm run dev
 ```
 
 ---
